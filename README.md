@@ -48,19 +48,23 @@ If the components do not fit properly into the slots, it can be moved into the s
 ## INPUT: 
 
 #### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
+<img width="1033" height="530" alt="image" src="https://github.com/user-attachments/assets/b86cfe88-f1ed-427b-864c-1386eb4b5fd4" />
+
 
 #### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
+
+<img width="1067" height="702" alt="image" src="https://github.com/user-attachments/assets/3176b9eb-8ad8-4f33-9a56-6071fdf66e51" />
+
 
 #### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
+<img width="1061" height="598" alt="image" src="https://github.com/user-attachments/assets/3d78c703-13d6-46bb-a463-7b07f843a11b" />
+
 
 #### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
+<img width="1055" height="658" alt="image" src="https://github.com/user-attachments/assets/99778358-f966-4fea-9767-4beae71f7b85" />
 
 #### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
+<img width="1035" height="683" alt="image" src="https://github.com/user-attachments/assets/1688355c-849d-4fd5-85f9-0c26d0ede1ba" />
 
 ## OUTPUT:
 
