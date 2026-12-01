@@ -25,25 +25,14 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+1.Open autodesk fusion 360 .Convert part design to hybrid
+<img width="418" height="240" alt="image" src="https://github.com/user-attachments/assets/36440c02-72b7-4676-bb5f-475a6f1567db" />
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+2.This component has 4 parts.We are gonna start with the base plate.
+3.Press create sketch and choose the XY plane.
+<img width="507" height="568" alt="Screenshot 2026-11-08 233147" src="https://github.com/user-attachments/assets/262b33ef-0961-4746-91aa-5b88787ae688" />
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
-
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
-
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
-
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+4.Draw an irregular octagon shape by drawing lines and connecting them.The lines are of measurements:
 
 ## INPUT: 
 
