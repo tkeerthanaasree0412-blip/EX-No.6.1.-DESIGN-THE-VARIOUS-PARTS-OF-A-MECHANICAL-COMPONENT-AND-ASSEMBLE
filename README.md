@@ -31,147 +31,85 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 
 2.Convert the part design into hybrid design by pressing the notepad symbol near the part design in the browser dialog box and the chossing hybrid design in the opened box and pressing ok.
 
+<img width="572" height="250" alt="image" src="https://github.com/user-attachments/assets/b5f5a66d-c6c3-4c11-937a-5eaf5ae06914" />
 
 
 3.This component has 4 parts.We are gonna start with the base plate.Press create sketch and choose the XY plane.
 
-4.Now Sketch a asymmetrical octagon with; top = 15.98mm, base = 22mm, vertical = 30.3mm, left and right diagonals = 14.1mm and 17.6mm, and bottom and top of the right side = 20mm and 18.85mm.
 
+~Base plate:
 
+4.Press create sketch and choose the XY plane.Now Sketch a asymmetrical octagon with by using the lines; top = 15.98mm, base = 22mm, vertical = 30.3mm, left and right diagonals = 14.1mm and 17.6mm, and bottom and top of the right side = 20mm and 18.85mm.
 
-Holes
+<img width="507" height="568" alt="Screenshot 2026-11-08 233147" src="https://github.com/user-attachments/assets/33505aa1-b53d-42db-bb86-34c1f77c2064" />
+<img width="363" height="461" alt="Screenshot 2026-10-11 172134" src="https://github.com/user-attachments/assets/ca2e852a-e322-4ca9-88e4-7b56271ba089" />
 
 
+5.Create a centralised 17mm diameter hole by using circle option and draw different circles of the following measurements to create holes 13mm from the right hand side and 17.6mm from the base. Further create 6 3mm diameter holes for pins. These should be positioned identically to those shown in the sketch.  top right is 2.75mm and 4mm from the relevant corner, top left is 7mm and 10.3mm and bottom right is 5mm and 4mm. Subsequent holes continue this trend.
 
-Create a centralised 17mm diameter hole 13mm from the right hand side and 17.6mm from the base. Further create 6 3mm diameter holes for pins. These should be positioned identically to those shown in the sketch.  top right is 2.75mm and 4mm from the relevant corner, top left is 7mm and 10.3mm and bottom right is 5mm and 4mm. Subsequent holes continue this trend.
+<img width="363" height="461" alt="image" src="https://github.com/user-attachments/assets/494b2f0f-649f-41e6-910f-81e91665c8a6" />
 
 
+6.Extrude the sketched plate 3mm.
 
-Centre hole
+<img width="503" height="605" alt="Screenshot 2026-11-03 211338" src="https://github.com/user-attachments/assets/7c7d4921-820d-43ff-adbf-41c7ada19fd8" />
 
 
+~Gear:
 
-Employ the Fit Point Spline function to sketch a freeform kidney shaped hole in the centre of the plate. This should only be created if it is included on your design. As it is not visible on the 3D view, do not include it if you are assembling from this.
+7.Go to Utilities, Add-Ins and Scripts and Add-Ins. Execute the SpurGear script. Input values of; module = 1.125, number of teeth = 24, root radius = 0.1mm, gear thickness = 3mm and hole size = 3mm. Although 18 complete teeth are illustrated, in reality approximately 6 are removed to allow for the gear arm.
 
+<img width="590" height="224" alt="image" src="https://github.com/user-attachments/assets/7697021b-be65-4eab-a491-e69d387af236" />
 
+<img width="1069" height="678" alt="image" src="https://github.com/user-attachments/assets/8ec18482-1965-42e1-853c-cbe82824a08b" />
 
-Extrusion
 
+<img width="254" height="467" alt="image" src="https://github.com/user-attachments/assets/2bea569d-e887-4ee8-bdb3-68564cd15353" />
 
 
-Extrude the sketched plate 3mm.
+8.Create a fresh sketch on the gears top face.Draw a construction line of 31mm.Now using the slot option draw a slot.The outer diameter is 8mm and the inner diameter is 3mm and press finish sketch.
 
 
+<img width="718" height="350" alt="image" src="https://github.com/user-attachments/assets/85581c33-9a42-4048-b06c-a676b9eb9725" />
 
-Gear arm
+9.Now using the extrude option under the join operation and extrude it for 3mm.Now our gear component is done.
 
 
+<img width="503" height="605" alt="Screenshot 2026-11-03 211338" src="https://github.com/user-attachments/assets/061c78ea-3d50-431b-bb43-b63c28364f57" />
 
-Gear
 
+~Gripper:
 
+10.Sketch two 3mm diameter circle on the XY plane. These must be 22mm apart. Around the left circle, sketch a 10mm diameter arc. Extend horizontal 10mm wide lines beyond the right hole.
 
-Navigate to Utilities, Add-Ins and Scripts and Add-Ins. Execute the SpurGear script. Input values of; module = 1.125, number of teeth = 24, root radius = 0.1mm, gear thickness = 3mm and hole size = 3mm. Although 18 complete teeth are illustrated, in reality approximately 6 are removed to allow for the gear arm.
 
 
+11.Approximately 1.95mm beneath the top of the plate and 3mm to the right of the right hand hole, sketch a line rising at an angle of 157.65 degrees for a length of 34.39mm. Complete the jaw’s curved, ‘thumb’ like end as depicted. Ensure that the lower arc is parallel to the slanting upper arc.
 
-Conversion to arm
 
+12.Extrude the clamp 3mm.Ensure that the root part is selected.
 
 
-Create a fresh sketch on the gears top face. Project the centre hole. Sketch a construction line 31mm right of centre. On this, create a 8mm outer circle and a 3mm inner hole. Sketch further construction lines, again 31mm right of centre and horizontal. These should also be tangential to the outer circle and projected onto the gear. Remove sections of the gear which impede the arm. Extrude the arm 3mm to merge it with the gear.
+<img width="503" height="605" alt="Screenshot 2026-11-03 211338" src="https://github.com/user-attachments/assets/6b203d24-60fd-489d-9e72-61ac133c635f" />
 
 
+13.Now except for the base plate we have to make copies for the other components using the copy and paste new option  and create duplicates 
 
-Connecting link
 
+14.Now we have to make sure that the base plate is grounded we can do that by Right clicking on the plate and using the ground option to Ground it.
 
+15.For joining the components go to Assemble and then Joint.
 
-Sketch two circles on the XY plane. These should be 31mm apart. Both should have a 7mm outer diameter and 3mm hole. Connect them using two further horizontal construction lines. These symbolise the link and result in a 3mm width. Finally, clip the inner arcs. Extrude the enclosed area 3mm.
 
+<img width="572" height="620" alt="image" src="https://github.com/user-attachments/assets/114337ae-deb5-4797-bc2d-6987057cdc09" />
 
 
-Clamp (Gripper Jaw)
+16.Link the 3mm central holes on both gear arms to the 3mm central plate mounting holes. Confirm that the gears engage and do so without overlapping.Connect the 3mm end holes on the connecting links to the 3mm top mounting holes on the plate.
 
-
-
-Arm
-
-
-
-Sketch two 3mm diameter holes on the XY plane. These must be 22mm apart. Around the left hole, sketch a 10mm diameter arc. Extend horizontal 10mm wide lines beyond the right hole.
-
-
-
-Slanted jaw
-
-
-
-Approximately 1.95mm beneath the top of the plate and 3mm to the right of the right hand hole, sketch a line rising at an angle of 157.65 degrees for a length of 34.39mm. Complete the jaw’s curved, ‘thumb’ like end as depicted. Ensure that the lower arc is parallel to the slanting upper arc.
-
-
-
-Extrusion
-
-
-
-Extrude the clamp 3mm.
-
-
-
-Assembly and joints
-
-
-
-Ensure that the root part is selected.
-
-
-
-Reproductions
-
-
-
-Either copy and paste or, if individual alteration of components is required, utilise Paste New. This should yield two gear arms (one reversed to produce symmetrical arms), two connecting links and two clamps (one mirrored to ensure jaws face each other).
-
-
-
-Plate anchoring
-
-
-
-Right click on the plate and Ground it.
-
-
-
-Joints
-
-
-
-Either click J or navigate to Assemble and then Joint.
-
-
-
-Link the 3mm central holes on both gear arms to the 3mm central plate mounting holes. Confirm that the gears engage and do so without overlapping.
-
-
-
-Connect the 3mm end holes on the connecting links to the 3mm top mounting holes on the plate.
-
-
-
-Relate the back 3mm hole on each clamp to the outer 3mm hole on its gear arm via a Revolute joint.
-
-
-
+17.Relate the back 3mm hole on each clamp to the outer 3mm hole on its gear arm via a Revolute joint.
 Also, join the 3mm central hole on each clamp to the open end of its connecting link using another Revolute joint.
 
-
-
-Gear synchronisation
-
-
-
-Access Assemble then Motion Link. Select the central Revolute joints of both gears. Input 360 and -360 degrees for the angles. Confirm the Reverse box to ensure that the gears rotate in opposing directions.
+18.Access Assemble then Motion Link. Select the central Revolute joints of both gears. Input 360 and -360 degrees for the angles. Confirm the Reverse box to ensure that the gears rotate in opposing directions.
 
 ## INPUT: 
 
